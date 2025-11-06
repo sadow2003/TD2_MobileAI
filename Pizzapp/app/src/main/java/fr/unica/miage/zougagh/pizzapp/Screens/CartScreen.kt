@@ -12,10 +12,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import fr.unica.miage.zougagh.pizzapp.data.CartViewModel
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.foundation.lazy.items
 
 @Composable
 fun CartScreen(cartViewModel: CartViewModel) {
-    val uiState by cartViewModel.uistate.collectAsState()
+    val uiState by cartViewModel.uiState.collectAsState()
 
     Column(
         modifier = Modifier.fillMaxSize().padding(16.dp),

@@ -11,7 +11,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import fr.unica.miage.zougagh.pizzapp.model.Pizza
 import androidx.compose.foundation.lazy.LazyColumn
@@ -39,11 +38,11 @@ class MainActivity : ComponentActivity() {
 fun PizzaCard(
     pizza: Int,
     modifier: Modifier = Modifier,
-    onClickPizza: () -> Unit  // [cite: 85]
+    onClickPizza: () -> Unit
 ) {
     Card(
         modifier = modifier,
-        onClick = onClickPizza // [cite: 86]
+        onClick = onClickPizza
     ) {
         Column(modifier = modifier) {
             Image(
@@ -97,14 +96,4 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
             .background(color = Color.Yellow),
         style = MaterialTheme.typography.headlineSmall
     )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    PizzaCard(
-        pizza = Pizza(name = "Capricciosa", price = 12.5, R.drawable.pizza1),
-        modifier = TODO(),
-        onClickPizza = TODO()
-    ) // Use a valid drawable name
 }

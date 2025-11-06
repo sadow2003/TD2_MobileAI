@@ -1,13 +1,11 @@
 package fr.unica.miage.zougagh.pizzapp
 
 
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.ShoppingCart
-import androidx.compose.material3.BottomAppBar
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -31,8 +29,8 @@ import fr.unica.ds4h.miage.pizzapp.data.DataSource
 
 import fr.unica.miage.zougagh.pizzapp.Screens.*
 import fr.unica.miage.zougagh.pizzapp.data.CartViewModel
+import fr.unica.miage.zougagh.pizzapp.data.PizzaMenu
 import fr.unica.miage.zougagh.pizzapp.data.PizzaViewModel
-import fr.unica.miage.zougagh.pizzapp.model.Pizza
 import kotlinx.serialization.Serializable
 
 
@@ -92,7 +90,7 @@ fun MyApp() {
             composable<PizzaList> {
                 val pizzaViewModel: PizzaViewModel = viewModel()
                 PizzaMenu(
-                    viewModel=pizzaViewModel,
+                    viewModel = pizzaViewModel,
                     navController = navController,
                 )
             }

@@ -1,4 +1,4 @@
-package fr.unica.miage.zougagh.pizzapp
+package fr.unica.miage.zougagh.pizzapp.data
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
@@ -7,9 +7,10 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import fr.unica.miage.zougagh.pizzapp.data.PizzaViewModel
+import fr.unica.miage.zougagh.pizzapp.PizzaCard
+import fr.unica.miage.zougagh.pizzapp.PizzaRoute
 
-    @Composable
+@Composable
     fun PizzaMenu(
         viewModel: PizzaViewModel, //
         navController: NavController
