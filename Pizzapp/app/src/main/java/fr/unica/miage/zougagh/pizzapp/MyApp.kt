@@ -42,5 +42,3 @@ fun MyApp() {
         }
     }
 }
-
-private fun DataSource.loadPizza(i: kotlin.Int): fr.unica.miage.zougagh.pizzapp.model.Pizza {}
