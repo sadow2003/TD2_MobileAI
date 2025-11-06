@@ -34,6 +34,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
+
 @Composable
 fun PizzaCard(
     pizza: Int,
