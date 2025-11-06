@@ -22,17 +22,21 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
+import fr.unica.miage.zougagh.pizzapp.data.CartViewModel
+import fr.unica.miage.zougagh.pizzapp.data.CartViewModel.CartItem
 import fr.unica.miage.zougagh.pizzapp.model.Pizza
 import org.w3c.dom.Text
 
 
 @Composable
-fun DetailPizza(pizza: Pizza, modifier: Modifier = Modifier) {
+fun DetailPizza(pizza: Pizza, modifier: Modifier = Modifier,cartViewModel: CartViewModel,) {
     var extraCheese by remember { mutableStateOf(50) }
 
     Scaffold(
         floatingActionButton = {
-            FloatingActionButton(onClick = { /* TODO: Order */ }) {
+            FloatingActionButton(onClick = {
+                cartViewModel.addPizzaToCart(pizza, extraCheese)
+            }) {
                 Icon(Icons.Filled.ShoppingCart, contentDescription = "Order")
             }
         }
@@ -68,4 +72,10 @@ fun DetailPizza(pizza: Pizza, modifier: Modifier = Modifier) {
             Spacer(modifier = Modifier.height(16.dp))
         }
     }
+}
+
+private fun CartViewModel.addPizzaToCart(
+    pizza: Pizza,
+    i: Int
+) {
 }
